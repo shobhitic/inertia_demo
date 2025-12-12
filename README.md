@@ -2,7 +2,11 @@
 
 This a demo Rails app for showcasing Inertia.js.
 
-First, we create a simple blog app with Articles, that is the Rails way!
+## Step 1:
+
+First, we create a simple blog app with Articles scaffold, that is the Rails way!
+
+## Step 2:
 
 Next, we add `inertia_rails` gem and instantiate it with the generator.
 
@@ -88,3 +92,15 @@ Inertia's Rails adapter successfully installed
 ```
 
 **Important caveat:** We flipped the order in `Procfile.dev` of commands from vite first to web first, so rails can run on port 3000 rather than 3100.
+
+## Step 3:
+
+We created a scaffold with Inertia views. The command we used was:
+
+```bash
+$ bin/rails generate inertia:scaffold post title:string body:text --inertia-templates inertia_tw_templates
+```
+
+This created a tailwind styles scaffold for Posts. You can check that the functionality at this point is exactly the same.
+
+The only difference is, one is being made with React, and the other is plain ol' HTML.
