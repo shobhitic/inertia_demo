@@ -104,3 +104,8 @@ $ bin/rails generate inertia:scaffold post title:string body:text --inertia-temp
 This created a tailwind styles scaffold for Posts. You can check that the functionality at this point is exactly the same.
 
 The only difference is, one is being made with React, and the other is plain ol' HTML.
+
+
+## Step 4:
+
+Played around with views to show the changes that are there.

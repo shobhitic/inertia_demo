@@ -1,16 +1,16 @@
-import { Head, Link } from '@inertiajs/react'
-import Post from './post'
-import { PostType } from './types'
+import { Head, Link } from "@inertiajs/react";
+import Post from "./post";
+import { PostType } from "./types";
 
 interface ShowProps {
-  post: PostType
-  flash: { notice?: string }
+  post: PostType;
+  flash: { notice?: string };
 }
 
 export default function Show({ post, flash }: ShowProps) {
   return (
     <>
-      <Head title={`Post #${post.id}`} />
+      <Head title={`${post.title}`} />
 
       <div className="mx-auto md:w-2/3 w-full px-8 pt-8">
         <div className="mx-auto">
@@ -19,8 +19,6 @@ export default function Show({ post, flash }: ShowProps) {
               {flash.notice}
             </p>
           )}
-
-          <h1 className="font-bold text-4xl">Post #{post.id}</h1>
 
           <Post post={post} />
 
@@ -49,5 +47,5 @@ export default function Show({ post, flash }: ShowProps) {
         </div>
       </div>
     </>
-  )
+  );
 }
